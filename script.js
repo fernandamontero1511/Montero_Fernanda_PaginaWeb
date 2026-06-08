@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const form = document.getElementById('registrationForm');
     const successAlert = document.getElementById('formSuccess');
 
-    // Referencias a los inputs del formulario
+    // Referencias a los inputs del formulario para obtener la informacion de los mismos
     const phoneInput = document.getElementById('userPhone');
     const nombreInput = document.getElementById('userName');
     const correoInput = document.getElementById('userEmail');
@@ -12,12 +12,12 @@ document.addEventListener('DOMContentLoaded', function () {
     const termsCheck = document.getElementById('termsCheck');
 
     // Expresiones Regulares (Regex)
-    const regexTelefono = /^[0-9]{8}$/; // Exactamente 8 números
+    const regexTelefono = /^[0-9]{8}$/; // Deben ser 8 números 
     const regexNombre = /^[A-ZÁÉÍÓÚÑ][a-zA-ZñÑáéíóúÁÉÍÓÚ]*(\s[A-ZÁÉÍÓÚÑ][a-zA-ZñÑáéíóúÁÉÍÓÚ]*)*$/; // Cada palabra inicia con Mayúscula
     const regexCorreo = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
     const regexPassword = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]).{8,}$/;
 
-    // Función auxiliar para validar campos individuales
+    // Función auxiliar para validar los campos individuales
     function validarCampo(input, regex) {
         if (regex.test(input.value.trim())) {
             input.classList.remove('is-invalid');
@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    // Función especial para validar el checkbox de términos
+    // Función para validar el checkbox del formulario
     function validarCheckbox(input) {
         if (input.checked) {
             input.classList.remove('is-invalid');
@@ -57,16 +57,16 @@ document.addEventListener('DOMContentLoaded', function () {
         // Agregar la clase global de Bootstrap para estilos visuales
         form.classList.add('was-validated');
 
-        // Si todo es válido, procedemos con el éxito
+        // Si todo es válido se procesa todo
         if (isPhoneValid && isNombreValid && isCorreoValid && isPasswordValid && isTermsValid) {
-            
-            // Mostrar mensaje de éxito de Eroda
+
+            // Mostrar mensaje de éxito 
             successAlert.classList.remove('d-none');
-            
-            // Limpiar el formulario y los estados de validación
+
+            // Limpiar el formulario y los mensajes de validación
             form.reset();
             form.classList.remove('was-validated');
-            
+
             const inputs = [phoneInput, nombreInput, correoInput, passwordInput, termsCheck];
             inputs.forEach(input => {
                 input.classList.remove('is-valid', 'is-invalid');
@@ -79,29 +79,30 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }, false);
 });
-//PARA EL CARRUSEL
 
-// 1. Array con las rutas de tus imágenes de ropa/catálogo
-    const imagenesCarrusel = [
-         'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80',
-        'https://thehappening.com/wp-content/uploads/2023/09/kjc-vlk-23-bare-700-lipstick-3ml-010oz-lip-liner-11g-0039oz-pack-hrtif-2023-09-22t063312262.jpg',   // Siguiente opción de ropa colgada
-        'https://franzzu.com/wp-content/uploads/2023/05/Mujer-1.1.1.jpg'    // Otra toma estética
-    ];
+//PARA EL CARRUSEL DE IMAGENES DEL BANNER DE INICIO
 
-    let indiceActual = 0;
-    const heroSection = document.querySelector('.hero-section');
+// Array con las rutas de las imagenes
+const imagenesCarrusel = [
+    'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=80',
+    'https://thehappening.com/wp-content/uploads/2023/09/kjc-vlk-23-bare-700-lipstick-3ml-010oz-lip-liner-11g-0039oz-pack-hrtif-2023-09-22t063312262.jpg',   // Siguiente opción de ropa colgada
+    'https://franzzu.com/wp-content/uploads/2023/05/Mujer-1.1.1.jpg'    // Otra toma estética
+];
 
-    // 2. Función para cambiar el fondo
-    function cambiarFondo() {
-        // Cambia la propiedad background-image del CSS
-        heroSection.style.backgroundImage = `url('${imagenesCarrusel[indiceActual]}')`;
-        
-        // Avanza al siguiente índice, y vuelve a 0 si llega al final
-        indiceActual = (indiceActual + 1) % imagenesCarrusel.length;
-    }
+let indiceActual = 0;
+const heroSection = document.querySelector('.hero-section');
 
-    // 3. Iniciar el carrusel de inmediato con la primera imagen
-    cambiarFondo();
+// Función para cambiar el fondo
+function cambiarFondo() {
+    // Cambia la propiedad background-image del CSS
+    heroSection.style.backgroundImage = `url('${imagenesCarrusel[indiceActual]}')`;
 
-    // 4. Configurar el intervalo para que cambie cada 4000 milisegundos (4 segundos)
-    setInterval(cambiarFondo, 4000);
+    // Avanza a la siguiente imagen, y vuelve a la imagen 0 si llega al final
+    indiceActual = (indiceActual + 1) % imagenesCarrusel.length;
+}
+
+// Iniciar el carrusel de inmediato con la primera imagen
+cambiarFondo();
+
+// Configurar el intervalo para que cambie cada  4 segundos
+setInterval(cambiarFondo, 4000);

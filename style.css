@@ -1,4 +1,4 @@
-/* --- Variables de Paleta de Colores --- */
+/* Paleta de Colores  */
 :root {
     --verde-pastel: #e3ebd9;
     --verde-olivo: #556b2f;
@@ -8,7 +8,7 @@
     --tracking-spacing: 0.12em;
 }
 
-/* --- Estilos Generales --- */
+/* Estilos generales de toda la pagina*/
 body {
     font-family: 'Plus Jakarta Sans', sans-serif;
     background-color: var(--blanco-hueso);
@@ -18,7 +18,10 @@ body {
     padding: 0;
 }
 
-h1, h2, h3, .brand-logo {
+h1,
+h2,
+h3,
+.brand-logo {
     font-family: 'Playfair Display', serif;
 }
 
@@ -26,14 +29,14 @@ h1, h2, h3, .brand-logo {
     letter-spacing: var(--tracking-spacing);
 }
 
-/* --- Top Bar --- */
+/* Barra de arriba */
 .top-bar {
     background-color: var(--verde-olivo);
     color: white;
     font-weight: 500;
 }
 
-/* --- Navbar Corregido --- */
+/* Navbar*/
 .brand-logo {
     font-size: 1.8rem;
     font-weight: 700;
@@ -47,7 +50,8 @@ h1, h2, h3, .brand-logo {
     transition: color 0.3s ease;
 }
 
-.navbar .nav-link:hover, .navbar .nav-link.active {
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
     color: var(--verde-olivo) !important;
 }
 
@@ -55,7 +59,7 @@ h1, h2, h3, .brand-logo {
     background-color: var(--verde-olivo);
 }
 
-/* --- Hero Section Corregido --- */
+
 
 
 
@@ -78,7 +82,7 @@ h1, h2, h3, .brand-logo {
     color: white;
 }
 
-/* --- Category Cards --- */
+/* Cards de la pagina */
 .section-title {
     font-weight: 700;
     color: var(--verde-olivo);
@@ -102,10 +106,10 @@ h1, h2, h3, .brand-logo {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(to top, rgba(43, 50, 38, 0.85) 10%, rgba(0,0,0,0) 60%);
+    background: linear-gradient(to top, rgba(43, 50, 38, 0.85) 10%, rgba(0, 0, 0, 0) 60%);
 }
 
-/* --- Beneficios --- */
+/* Seccion con la linea verde horizontal */
 .bg-pastel-green {
     background-color: var(--verde-pastel);
 }
@@ -114,7 +118,7 @@ h1, h2, h3, .brand-logo {
     color: var(--verde-olivo);
 }
 
-/* --- Newsletter & Formulario --- */
+/* Formulario */
 .newsletter-box {
     background-color: white;
     border: 1px solid rgba(85, 107, 47, 0.15);
@@ -143,7 +147,7 @@ h1, h2, h3, .brand-logo {
     background-color: var(--verde-olivo-dark);
 }
 
-/* --- Footer --- */
+/* Footer */
 .footer-section {
     background-color: #f1f5ed;
 }
@@ -175,16 +179,14 @@ h1, h2, h3, .brand-logo {
     transform: translateY(-3px);
 }
 
-/* ==========================================================================
-   --- Nuevos Estilos para Páginas Secundarias (Eroda) ---
-   ========================================================================== */
+/* Estilos para las páginas secundarias  */
 
-/* --- Texto Dinámico basado en tus variables --- */
+
 .text-olive {
     color: var(--verde-olivo) !important;
 }
 
-/* --- Tarjetas de Producto Estilizadas --- */
+/* Cards de los productos  */
 .product-card {
     background-color: white;
     border: 1px solid rgba(85, 107, 47, 0.1) !important;
@@ -203,11 +205,12 @@ h1, h2, h3, .brand-logo {
 
 @media (max-width: 576px) {
     .product-card img {
-        height: 180px; /* Altura más cómoda para pantallas de celulares */
+        height: 180px;
+        /* Altura  para pantallas de celulares */
     }
 }
 
-/* --- Botones Secundarios (Esquema Olivo) --- */
+/* Botones Secundarios  */
 .btn-outline-olive {
     color: var(--verde-olivo);
     border-color: var(--verde-olivo);
@@ -221,9 +224,10 @@ h1, h2, h3, .brand-logo {
     color: white;
 }
 
-/* --- Filtros Laterales (Página Accesorios) --- */
+/* Filtros Laterales de la pagina Accesorios  */
 aside .bg-light {
-    background-color: #f1f5ed !important; /* Mismo tono sutil del footer */
+    background-color: #f1f5ed !important;
+    /* Mismo tono sutil del footer */
     border: 1px solid rgba(85, 107, 47, 0.05);
 }
 
@@ -231,7 +235,7 @@ aside .bg-light {
     font-size: 0.75rem;
 }
 
-/* --- Pestañas de Temporada (Página Prendas) --- */
+/* Pestañas de la Página Prendas (las estaciones) */
 #seasonTabs .nav-link {
     color: var(--texto-oscuro);
     opacity: 0.6;
@@ -254,31 +258,32 @@ aside .bg-light {
     font-weight: 600;
 }
 
-/* --- Contenedor de Video Tutoriales Responsivos --- */
+/* Contenedor de Video de los tutoriales Responsivos  */
 .ratio-16x9 {
     border-bottom: 1px solid rgba(85, 107, 47, 0.1);
 }
 
-/* --- Estilos Especiales para Novedades --- */
+/* Estilos para la pagina de  Novedades  */
 .bg-light {
-    background-color: #f1f5ed !important; /* Consistencia con tu paleta suave */
+    background-color: #f1f5ed !important;
 }
 
-/* Subtítulo pequeño de categoría arriba del título de producto */
+/* Subtítulo pequeño de la categoría arriba del título de producto */
 .text-xs {
     font-size: 0.72rem;
     font-weight: 600;
 }
 
-/* Efecto hover suave para el banner principal */
+/* hover suave para el banner principal */
 .transition-image {
     transition: transform 0.5s ease;
 }
+
 .row:hover .transition-image {
     transform: scale(1.03);
 }
 
-/* Insignias de Novedades ajustadas */
+
 .badge {
     font-weight: 500;
     letter-spacing: 0.05em;
@@ -287,24 +292,24 @@ aside .bg-light {
 
 
 
-/* PARA EL HEADER */
+/* DISEÑO PARA EL HEADER */
 .hero-text-card {
-    /* Usamos rgba para darle transparencia. El 0.85 es el nivel de opacidad (85%) */
-    background-color: rgba(91, 110, 70, 0.85); 
-    
-    /* Este truco añade un efecto de "vidrio esmerilado" (blur) muy elegante detrás de la tarjeta */
+    /*Lpara la transparencia al 85% */
+    background-color: rgba(91, 110, 70, 0.85);
+
+    /*  efecto blur en la tarjeta */
     backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px); /* Compatibilidad para Safari */
-    
+    -webkit-backdrop-filter: blur(8px);
+
     border-radius: 15px;
     transition: background-color 0.3s ease;
 }
+
 .hero-section {
-    min-height: 80vh; /* O la altura que prefieras para tu banner */
+    min-height: 80vh;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    /* Esto creará el efecto de desvanecimiento suave al cambiar de imagen */
-    transition: background-image 1s ease-in-out; 
+    /* efecto de desvanecimiento suave al cambiar de imagen */
+    transition: background-image 1s ease-in-out;
 }
-
