@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERODA | Luce tu esencia</title>
+    <!-- Bootstrap 5 CSS (Online) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Enlace al CSS Local (Asegúrate que el archivo se llame style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar text-center py-2">
+        <p class="m-0 small tracking-wide">✨ Envíos gratis por compras mayores a Bs. 350• Descubre las novedades ✨</p>
+    </div>
+
+    <!-- Navigation Header -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand brand-logo" href="#">ERODA</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-uppercase small tracking-wide">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="prendas.html">Ropa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="accesorios.html">Accesorios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="maquillaje.html">Maquillaje</a></li>
+                    <li class="nav-item"><a class="nav-link text-danger" href="novedades.html">Novedades 🔥</a></li>
+                </ul>
+                <div class="nav-icons d-flex gap-3">
+                    <a href="#" class="text-secondary" aria-label="Buscar"><i class="bi bi-search fs-5"></i></a>
+                    <a href="#" class="text-secondary" aria-label="Mi Perfil"><i class="bi bi-person fs-5"></i></a>
+                    <a href="#" class="text-secondary position-relative" aria-label="Carrito">
+                        <i class="bi bi-bag fs-5"></i>
+                        <span
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-olive">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Banner Principal con el nuevo Lema) -->
+   <header class="hero-section d-flex align-items-center text-center text-md-start">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 p-4 p-md-5 hero-text-card text-white">
+                <h1 class="display-4 fw-bold mb-3">Luce tu esencia.</h1>
+                <p class="lead mb-4 opacity-90">
+                    Ropa, accesorios y maquillaje seleccionados cuidadosamente para resaltar tu esencia.
+                </p>
+                <a href="#" class="btn btn-custom-white btn-lg px-4 rounded-pill text-uppercase text-xs tracking-wide">
+                    Explorar Colección
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <!-- Categorías -->
+    <main class="container my-5 py-4">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Comprar por Categoría</h2>
+            <p class="text-muted">Descubre lo último en tendencias elegidas para ti</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="category-card position-relative overflow-hidden rounded-4 shadow-sm">
+                    <img src="https://s.alicdn.com/@sc04/kf/Hdd3e24a7cf684f24b16cc9cdf1305112N.jpg_300x300.jpg"
+                        alt="Ropa" class="w-100 h-100 object-fit-cover">
+                    <div class="category-overlay d-flex align-items-end p-4">
+                        <div class="w-100 text-center">
+                            <h3 class="h4 text-white mb-2">Prendas</h3>
+                            <a href="prendas.html" class="btn btn-sm btn-light rounded-pill px-3">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="category-card position-relative overflow-hidden rounded-4 shadow-sm">
+                    <img src="https://bohooaccesorios.com/cdn/shop/products/bodegonjoyerotravel.jpg?v=1756223902&width=1080"
+                        alt="Accesorios" class="w-100 h-100 object-fit-cover">
+                    <div class="category-overlay d-flex align-items-end p-4">
+                        <div class="w-100 text-center">
+                            <h3 class="h4 text-white mb-2">Accesorios</h3>
+                            <a href="accesorios.html" class="btn btn-sm btn-light rounded-pill px-3">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="category-card position-relative overflow-hidden rounded-4 shadow-sm">
+                    <img src="https://hips.hearstapps.com/hmg-prod/images/rare-beauty-1625219217.jpg?resize=980:*   "
+                        alt="Maquillaje" class="w-100 h-100 object-fit-cover">
+                    <div class="category-overlay d-flex align-items-end p-4">
+                        <div class="w-100 text-center">
+                            <h3 class="h4 text-white mb-2">Maquillaje</h3>
+                            <a href="maquillaje.html" class="btn btn-sm btn-light rounded-pill px-3">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Beneficios -->
+    <section class="bg-pastel-green py-5 my-5">
+        <div class="container text-center text-olive">
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <i class="bi bi-truck fs-2"></i>
+                    <h5 class="mt-2 h6 fw-bold">Envíos Rápidos</h5>
+                </div>
+                <div class="col-6 col-md-3">
+                    <i class="bi bi-arrow-counterclockwise fs-2"></i>
+                    <h5 class="mt-2 h6 fw-bold">Aceptamos Devoluciones</h5>
+                </div>
+                <div class="col-6 col-md-3">
+                    <i class="bi bi-shield-check fs-2"></i>
+                    <h5 class="mt-2 h6 fw-bold">Pago 100% Seguro</h5>
+                </div>
+                <div class="col-6 col-md-3">
+                    <i class="bi bi-heart fs-2"></i>
+                    <h5 class="mt-2 h6 fw-bold">Todo elegido con amor para ti</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de Registro / Newsletter -->
+    <!-- Formulario de Registro / Newsletter Ampliado -->
+    <section class="container my-5 py-5 text-center">
+        <div class="row justify-content-center">
+            <div class="col-md-6 newsletter-box p-4 p-md-5 rounded-4 shadow-sm">
+                <h2 class="section-title mb-3">Únete al Club Eroda</h2>
+                <p class="text-muted mb-4 small">Regístrate para recibir un 10% de descuento en tu primera compra,
+                   y enterarte de lanzamientos exclusivos antes que nadie.</p>
+
+                <form id="registrationForm" class="needs-validation" novalidate>
+
+                    <!-- Campo: Nombre del Cliente -->
+                    <div class="mb-3 text-start">
+                        <label for="userName"
+                            class="form-label small fw-bold text-muted text-uppercase tracking-wide">Nombre
+                            Completo</label>
+                        <input type="text" class="form-control custom-input" id="userName" placeholder="Ej: Fernanda Montero Capi"
+                            required>
+                        <div class="invalid-feedback small mt-1">
+                            Se debe iniciar con letra mayuscula cada nombre y apellido. Sin números.
+                        </div>
+                    </div>
+
+                    <!-- Campo: Número de Teléfono -->
+                    <div class="mb-3 text-start">
+                        <label for="userPhone"
+                            class="form-label small fw-bold text-muted text-uppercase tracking-wide">Número de
+                            Teléfono</label>
+                        <input type="tel" class="form-control custom-input" id="userPhone" placeholder="Ej: 71234567"
+                            required>
+                        <div class="invalid-feedback small mt-1">
+                            Debe ingresar un número de teléfono válido de exactamente 8 dígitos.
+                        </div>
+                    </div>
+
+
+                    <!-- Campo: Correo Electrónico (Ya existente) -->
+                    <div class="mb-3 text-start">
+                        <label for="userEmail"
+                            class="form-label small fw-bold text-muted text-uppercase tracking-wide">Correo
+                            Electrónico</label>
+                        <input type="email" class="form-control custom-input" id="userEmail"
+                            placeholder="Tu correo electrónico" required>
+                        <div class="invalid-feedback small mt-1">Por favor, introduce un correo electrónico válido (ej:
+                            fer@servidor.com).</div>
+                    </div>
+
+                    <!-- Campo: Contraseña -->
+                    <div class="mb-3 text-start">
+                        <label for="userPassword"
+                            class="form-label small fw-bold text-muted text-uppercase tracking-wide">Contraseña</label>
+                        <input type="password" class="form-control custom-input" id="userPassword"
+                            placeholder="Mínimo 8 caracteres" required>
+                        <div class="invalid-feedback small mt-1">
+                            Debe tener al menos 8 caracteres, incluyendo números, letras (mayúsculas y minúsculas) y
+                            caracteres especiales.
+                        </div>
+                    </div>
+
+                    <!-- Checkbox de Términos (Ya existente) -->
+                    <div class="mb-4 form-check text-start">
+                        <input type="checkbox" class="form-check-input" id="termsCheck" required>
+                        <label class="form-check-label small text-muted" for="termsCheck">Acepto recibir correos 
+                            sobre las novedades y servicios.</label>
+                    </div>
+
+                    <!-- Botón de Envío Estilizado -->
+                    <button type="submit"
+                        class="btn btn-olive w-100 py-2.5 rounded-pill text-uppercase tracking-wide small">Registrarme
+                        ahora</button>
+                </form>
+
+                <!-- Mensaje de Éxito Oculto (Ya existente) -->
+                <div id="formSuccess" class="alert alert-success mt-3 d-none rounded-pill small" role="alert">
+                    ¡Bienvenida a Eroda! Tu cuenta ha sido creada. Revisa tu correo para tu regalo de bienvenida. ✨
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <h4 class="brand-logo mb-3">ERODA</h4>
+                    <p class="small opacity-75 pe-md-4">Tu espacio ideal para encontrar esa pieza de ropa o toque de
+                        maquillaje que te hace sentir única. Espacio diseñado para chicas auténticas.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="text-uppercase tracking-wide small fw-bold mb-3 text-olive">Ayuda</h6>
+                    <ul class="list-unstyled footer-links small">
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Envíos & Entregas</a></li>
+                        <li><a href="#">Cambios & Devoluciones</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="text-uppercase tracking-wide small fw-bold mb-3 text-olive">Políticas</h6>
+                    <ul class="list-unstyled footer-links small">
+                        <li><a href="#">Aviso Legal</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos de Servicio</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-center text-md-start">
+                    <h6 class="text-uppercase tracking-wide small fw-bold mb-3 text-olive">Síguenos</h6>
+                    <div class="d-flex justify-content-center justify-content-md-start gap-3 fs-5">
+                        <a href="#" class="text-secondary-emphasis transition-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-secondary-emphasis transition-icon"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" class="text-secondary-emphasis transition-icon"><i class="bi bi-facebook"></i></a>
+                       
+                    </div>
+                </div>
+            </div>
+            <hr class="opacity-10 text-dark">
+            <div class="text-center small opacity-50 mt-3">
+                <p class="m-0">&copy; 2026 ERODA. Todos los derechos reservados. Creado con ♡</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle (Online) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript Local -->
+    <script src="script.js"></script>
+</body>
+
+</html>

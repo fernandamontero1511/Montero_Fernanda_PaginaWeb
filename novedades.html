@@ -1,0 +1,218 @@
+<!-- [Usa aquí el mismo Navbar de tu página principal] -->
+ <!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERODA | Luce tu esencia</title>
+    <!-- Bootstrap 5 CSS (Online) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Enlace al CSS Local (Asegúrate que el archivo se llame style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <!-- Top Announcement Bar -->
+    <div class="top-bar text-center py-2">
+        <p class="m-0 small tracking-wide">✨ Envíos gratis por compras mayores a Bs. 350• Descubre las novedades ✨</p>
+    </div>
+
+    <!-- Navigation Header -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand brand-logo" href="#">ERODA</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto text-uppercase small tracking-wide">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="prendas.html">Ropa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="accesorios.html">Accesorios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="maquillaje.html">Maquillaje</a></li>
+                    <li class="nav-item"><a class="nav-link text-danger" href="novedades.html">Novedades 🔥</a></li>
+                </ul>
+                <div class="nav-icons d-flex gap-3">
+                    <a href="#" class="text-secondary" aria-label="Buscar"><i class="bi bi-search fs-5"></i></a>
+                    <a href="#" class="text-secondary" aria-label="Mi Perfil"><i class="bi bi-person fs-5"></i></a>
+                    <a href="#" class="text-secondary position-relative" aria-label="Carrito">
+                        <i class="bi bi-bag fs-5"></i>
+                        <span
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-olive">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+<main class="container my-5 py-4">
+    <!-- Encabezado de la Sección con un toque editorial -->
+    <div class="text-center mb-5">
+        <span class="text-uppercase tracking-wide small text-olive fw-bold bg-pastel-green px-3 py-1 rounded-pill">En tendencia AHORA</span>
+        <h1 class="display-4 fw-bold text-olive mt-3 mb-2">Lo Último en Tendencia</h1>
+        <p class="text-muted max-w-md mx-auto">La mezcla perfecta de prendas, accesorios y maquillaje que están rompiendo las redes esta semana. Diseñado para chicas auténticas.</p>
+    </div>
+
+    <!-- Banner Destacado / Lanzamiento Estrella -->
+    <div class="row mb-5 align-items-center bg-light p-4 rounded-4 shadow-sm mx-1">
+        <div class="col-md-6 p-0 overflow-hidden rounded-4" style="max-height: 400px;">
+            <img src="https://i.pinimg.com/736x/49/d8/16/49d816dd7fd70ca6df751a3cefca1c52.jpg" alt="New Trend" class="w-100 h-100 object-fit-cover transition-image">
+        </div>
+        <div class="col-md-6 p-4 p-md-5">
+            <span class="text-danger small text-uppercase tracking-wide fw-bold">🔥 Sold Out Alert</span>
+            <h2 class="fw-bold text-olive my-2">Look Minimalista "Clean Girl"</h2>
+            <p class="text-muted small">Consigue el balance perfecto entre ropa cómoda y accesorios dorados de alto impacto, complementado con un maquillaje efecto glowy natural.</p>
+            <a href="#feed-novedades" class="btn btn-olive btn-sm rounded-pill px-4 text-uppercase tracking-wide">Ver Productos</a>
+        </div>
+    </div>
+
+    <!-- Feed Híbrido de Productos (Prendas, Accesorios y Maquillaje mezclados) -->
+    <div id="feed-novedades" class="row g-4">
+        
+        <!-- Producto 1: Ropa (Prenda) -->
+        <div class="col-6 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden product-card position-relative">
+                <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-danger text-uppercase small py-1.5 px-2.5" style="z-index: 10;">Nuevo</span>
+                <img src="https://i.etsystatic.com/23173040/r/il/8a40ab/4252965526/il_fullxfull.4252965526_84bu.jpg" class="card-img-top" alt="Prenda Novedad">
+                <div class="card-body text-center p-3">
+                    <span class="text-muted text-uppercase tracking-wide text-xs">Prendas</span>
+                    <h5 class="h6 fw-bold mb-1 mt-1">Cardigan-Harry Styles</h5>
+                    <p class="text-olive small mb-2 fw-bold">Bs.200</p>
+                    <button class="btn btn-outline-olive btn-sm w-100 rounded-pill">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Producto 2: Maquillaje -->
+        <div class="col-6 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden product-card position-relative">
+                <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-danger text-uppercase small py-1.5 px-2.5" style="z-index: 10;">Nuevo</span>
+                <img src="https://cyzone.cyzone.com/wp-content/uploads/2022/07/Artboard-5-1.jpg" class="card-img-top" alt="Maquillaje Novedad">
+                <div class="card-body text-center p-3">
+                    <span class="text-muted text-uppercase tracking-wide text-xs">Maquillaje</span>
+                    <h5 class="h6 fw-bold mb-1 mt-1">Iluminador</h5>
+                    <p class="text-olive small mb-2 fw-bold">Bs.120</p>
+                    <button class="btn btn-outline-olive btn-sm w-100 rounded-pill">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Producto 3: Accesorios -->
+        <div class="col-6 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden product-card position-relative">
+                <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-danger text-uppercase small py-1.5 px-2.5" style="z-index: 10;">Nuevo</span>
+                <img src="https://lolypopuio.com/wp-content/uploads/2025/09/set-x3-snitch-dorada-2-600x600.jpg" class="card-img-top" alt="Accesorio Novedad">
+                <div class="card-body text-center p-3">
+                    <span class="text-muted text-uppercase tracking-wide text-xs">Accesorios</span>
+                    <h5 class="h6 fw-bold mb-1 mt-1">Set Collar, Llavero-Snitch Dorada-HARRY POTTER</h5>
+                    <p class="text-olive small mb-2 fw-bold">Bs.180</p>
+                    <button class="btn btn-outline-olive btn-sm w-100 rounded-pill">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Producto 4: Ropa (Prenda) -->
+        <div class="col-6 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden product-card position-relative">
+                <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-dark text-uppercase small py-1.5 px-2.5" style="z-index: 10;">Tendencia ✨</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNADpju9F-KUX2xSI85_Z0u3hqIVSiJi218g&s" class="card-img-top" alt="Prenda Novedad 2">
+                <div class="card-body text-center p-3">
+                    <span class="text-muted text-uppercase tracking-wide text-xs">Prendas</span>
+                    <h5 class="h6 fw-bold mb-1 mt-1">Cardigan-Taylor Swift</h5>
+                    <p class="text-olive small mb-2 fw-bold">Bs.210</p>
+                    <button class="btn btn-outline-olive btn-sm w-100 rounded-pill">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Producto 5: Accesorios -->
+        <div class="col-6 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden product-card position-relative">
+                <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-dark text-uppercase small py-1.5 px-2.5" style="z-index: 10;">Tendencia ✨</span>
+                <img src="https://http2.mlstatic.com/D_NQ_NP_738555-MLM89584593217_082025-O.webp" class="card-img-top" alt="Accesorio Novedad 2">
+                <div class="card-body text-center p-3">
+                    <span class="text-muted text-uppercase tracking-wide text-xs">Accesorios</span>
+                    <h5 class="h6 fw-bold mb-1 mt-1">Bolso de Mano de HARRY POTTER</h5>
+                    <p class="text-olive small mb-2 fw-bold">Bs.280</p>
+                    <button class="btn btn-outline-olive btn-sm w-100 rounded-pill">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Producto 6: Maquillaje -->
+        <div class="col-6 col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden product-card position-relative">
+                <span class="position-absolute top-0 start-0 m-3 badge rounded-pill bg-dark text-uppercase small py-1.5 px-2.5" style="z-index: 10;">Tendencia ✨</span>
+                <img src="https://images-na.ssl-images-amazon.com/images/I/715B7U9gGPL._AC_UL495_SR435,495_.jpg" class="card-img-top" alt="Maquillaje Novedad 2">
+                <div class="card-body text-center p-3">
+                    <span class="text-muted text-uppercase tracking-wide text-xs">Maquillaje YUYA</span>
+                    <h5 class="h6 fw-bold mb-1 mt-1">Mascara de Pestañas</h5>
+                    <p class="text-olive small mb-2 fw-bold">Bs. 180</p>
+                    <button class="btn btn-outline-olive btn-sm w-100 rounded-pill">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<!-- [Usa aquí el mismo Footer de tu página principal] -->
+ <!-- Footer -->
+    <footer class="footer-section pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <h4 class="brand-logo mb-3">ERODA</h4>
+                    <p class="small opacity-75 pe-md-4">Tu espacio ideal para encontrar esa pieza de ropa o toque de
+                        maquillaje que te hace sentir única. Espacio diseñado para chicas auténticas.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="text-uppercase tracking-wide small fw-bold mb-3 text-olive">Ayuda</h6>
+                    <ul class="list-unstyled footer-links small">
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Envíos & Entregas</a></li>
+                        <li><a href="#">Cambios & Devoluciones</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h6 class="text-uppercase tracking-wide small fw-bold mb-3 text-olive">Políticas</h6>
+                    <ul class="list-unstyled footer-links small">
+                        <li><a href="#">Aviso Legal</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos de Servicio</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-center text-md-start">
+                    <h6 class="text-uppercase tracking-wide small fw-bold mb-3 text-olive">Síguenos</h6>
+                    <div class="d-flex justify-content-center justify-content-md-start gap-3 fs-5">
+                        <a href="#" class="text-secondary-emphasis transition-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-secondary-emphasis transition-icon"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" class="text-secondary-emphasis transition-icon"><i class="bi bi-facebook"></i></a>
+                       
+                    </div>
+                </div>
+            </div>
+            <hr class="opacity-10 text-dark">
+            <div class="text-center small opacity-50 mt-3">
+                <p class="m-0">&copy; 2026 ERODA. Todos los derechos reservados. Creado con ♡</p>
+            </div>
+        </div>
+    </footer>
+       <!-- Bootstrap 5 JS Bundle (Online) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript Local -->
+    <script src="script.js"></script>
+</body>
+
+</html>
